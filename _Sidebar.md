@@ -11,6 +11,5 @@
 
 **Relations**
 
-* [Setup](https://github.com/JGdijk/ords/wiki/Setup-Relations)
 * [Retrieving](https://github.com/JGdijk/ords/wiki/Retrieving-the-relation)
 * [Attaching Detaching](https://github.com/JGdijk/ords/wiki/Attaching---Detaching)
