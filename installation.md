@@ -4,7 +4,7 @@ To install this library, run:
 
 To import it to your project:
 
-    const ords = new Ords([ModelConfigs]);
+    const ords = new Ords([ModelConfig]);
 
 A model config looks like:
 
