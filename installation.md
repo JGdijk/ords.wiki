@@ -16,3 +16,7 @@ A model config looks like:
         model: User,
         relations: [RelationConfig]
     }
+
+A relation config looks like:
+
+    {name: 'tasks', model_name: 'task', type: 'hasMany'},
