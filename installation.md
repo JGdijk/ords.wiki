@@ -19,4 +19,4 @@ A model config looks like:
 
 A relation config looks like:
 
-    {name: 'tasks', model_name: 'task', type: 'hasMany'},
+    {name: 'tasks', model_name: 'task', type: 'hasMany'}
