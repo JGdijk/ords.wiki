@@ -15,4 +15,4 @@ _*see the statement section how to select which items to update._
 
 To remove items use the remove() function:
 
-    ords.use('task').remove(); // removes all the tasks
+    ords.use('task').remove([ids]); // removes all the tasks
