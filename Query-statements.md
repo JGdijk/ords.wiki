@@ -14,7 +14,7 @@ The following functions are added to select your models (more comming):
 
 * **whereEmpty**(key) / **whereNotEmpty**(key)
 
-* **whereHas**(relation) / **whereNotHas**(relation)
+* **whereHas**(relation) / **whereDoesntHave**(relation)
 
 * **orderBy**(key, order)
 
