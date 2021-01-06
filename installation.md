@@ -8,12 +8,11 @@ To import it to your project:
 
 A model config looks like:
 
-   `export class User extends Model {
-   
-   }
+    export class User extends Model {
+    }
 
-   export const UserModelConfig = {
-       name: 'user',
-       model: User,
-       relations: [RelationConfig]
-   }`
+    export const UserModelConfig = {
+        name: 'user',
+        model: User,
+        relations: [RelationConfig]
+    }
