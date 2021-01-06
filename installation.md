@@ -8,7 +8,7 @@ To import it to your project:
 
 A model config looks like:
 
-   export class User extends Model {
+   `export class User extends Model {
    
    }
 
@@ -16,4 +16,4 @@ A model config looks like:
        name: 'user',
        model: User,
        relations: [RelationConfig]
-   }
+   }`
