@@ -9,7 +9,7 @@ _*you can also add a singel item by inserting a single object instead of an arra
 
 To **update** items use the **update()** function:
 
-    ords.use('task').update({name: 'all the same'}); //gives all the tasks the same name
+    ords.use('task').update({name: 'all the same'}, [ids]); //gives all the tasks the same name
 
 _*see the statement section how to select which items to update._
 
