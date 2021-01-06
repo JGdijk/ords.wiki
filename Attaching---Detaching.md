@@ -25,7 +25,7 @@ It is also possible to detach **directly** on a **retrieved model**:
 
     this.task.detach('Project', 1);
 
-You can also add a relation directly on a model with the addRelation() function
+You can also add a relation directly on a model with the **addRelation()** function, this will function as an add and attach in one.
 
     ords.use('task').find(1).subscribe(task => {
         this.task = task;
